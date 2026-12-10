@@ -37,7 +37,3 @@ pyRevit tools for Autodesk Revit that read the rooms in a model and help estimat
 - Rooms inside **linked models** are not read.
 - Tile counts assume simple rectangular rooms. L-shaped or angled rooms give approximate numbers.
 - It estimates tile cost only. Labour, adhesive, grout and taxes are not included.
-
-## Author
-
-Your Name, Civil Engineering, Walchand College of Engineering, Sangli
