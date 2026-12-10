@@ -11,3 +11,4 @@
 ### Manual install (if install.bat doesn't work)
 
 Copy the folder `Room Estimator.extension` into `%APPDATA%\pyRevit\Extensions` (paste that path into the File Explorer address bar), then reload pyRevit in Revit.
+### Trupti Narad <truptinarad06@gmail.com>
